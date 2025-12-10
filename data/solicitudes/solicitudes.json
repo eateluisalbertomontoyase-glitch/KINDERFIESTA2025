@@ -131,7 +131,7 @@
     {
         "id": "solicitud_20251028_212411",
         "fecha_solicitud": "2025-10-28T21:24:11.989154",
-        "estado": "pendiente",
+        "estado": "rechazado",
         "datos": {
             "nombre": "Salon Infantil Luna",
             "categoria": "Salón Infantil",
@@ -156,12 +156,14 @@
                 "4.jpg"
             ],
             "carpeta_fotos": "solicitud_20251028_212411"
-        }
+        },
+        "fecha_rechazo": "2025-11-18T10:50:56.087588",
+        "motivo_rechazo": "Fotos"
     },
     {
         "id": "solicitud_20251028_215745",
         "fecha_solicitud": "2025-10-28T21:57:45.358263",
-        "estado": "pendiente",
+        "estado": "aprobado",
         "datos": {
             "nombre": "Salon Infantil Luna",
             "categoria": "Salón Infantil",
@@ -184,7 +186,9 @@
                 "3.jpg"
             ],
             "carpeta_fotos": "solicitud_20251028_215745"
-        }
+        },
+        "fecha_aprobacion": "2025-11-18T10:06:15.696415",
+        "salon_id": 10
     },
     {
         "id": "solicitud_20251028_222222",
@@ -247,5 +251,505 @@
         },
         "fecha_rechazo": "2025-10-29T14:56:11.172196",
         "motivo_rechazo": "fotos"
+    },
+    {
+        "id": "solicitud_20251112_172007",
+        "fecha_solicitud": "2025-11-12T17:20:07.371237",
+        "estado": "aprobado",
+        "datos": {
+            "nombre": "Salon infantil Miguel",
+            "categoria": "Salón Infantil",
+            "descripcion": "Local dedicado para niños con juegos interactivos",
+            "direccion": "Av. Juan pablo",
+            "zona": "Ciudad Satelite",
+            "telefono": "67107296",
+            "whatsapp": "67107296",
+            "email": "eate.luisalberto.montoya.se@unifranz.edu.bo",
+            "google_maps": "https://maps.app.goo.gl/9QhcY4kUmMiAjDfJ7",
+            "horarios": {
+                "martes": "09:00 - 19:00"
+            },
+            "servicios": [
+                "Inflables",
+                "Juegos"
+            ],
+            "fotos": [
+                "1.jpg",
+                "2.jpg",
+                "3.jpg"
+            ],
+            "carpeta_fotos": "solicitud_20251112_172007"
+        },
+        "fecha_aprobacion": "2025-11-12T17:20:47.119729",
+        "salon_id": 8
+    },
+    {
+        "id": "solicitud_20251112_172314",
+        "fecha_solicitud": "2025-11-12T17:23:14.564212",
+        "estado": "aprobado",
+        "datos": {
+            "nombre": "Salon infantil Miguel",
+            "categoria": "Salón Infantil",
+            "descripcion": "jshfu",
+            "direccion": "Av. Juan pablo",
+            "zona": "Ciudad Satelite",
+            "telefono": "67107296",
+            "whatsapp": "67107296",
+            "email": "eate.luisalberto.montoya.se@unifranz.edu.bo",
+            "google_maps": "https://maps.app.goo.gl/9QhcY4kUmMiAjDfJ7",
+            "horarios": {
+                "lunes": "09:00 - 19:00",
+                "martes": "09:00 - 19:00"
+            },
+            "servicios": [
+                "Decoración",
+                "Juegos"
+            ],
+            "fotos": [
+                "1.jpg",
+                "2.jpg",
+                "3.jpg",
+                "4.jpg"
+            ],
+            "carpeta_fotos": "solicitud_20251112_172314"
+        },
+        "fecha_aprobacion": "2025-11-12T17:23:35.954329",
+        "salon_id": 9
+    },
+    {
+        "id": "solicitud_20251112_180724",
+        "fecha_solicitud": "2025-11-12T18:07:24.772068",
+        "estado": "rechazado",
+        "datos": {
+            "nombre": "Salon infantil Miguel",
+            "categoria": "Salón Infantil",
+            "descripcion": "Local dedicado para niños",
+            "direccion": "Av. Juan pablo",
+            "zona": "Ciudad Satelite",
+            "telefono": "67107296",
+            "whatsapp": "67107296",
+            "email": "eate.luisalberto.montoya.se@unifranz.edu.bo",
+            "google_maps": "https://maps.app.goo.gl/9QhcY4kUmMiAjDfJ7",
+            "horarios": {
+                "martes": "09:00 - 19:00"
+            },
+            "servicios": [
+                "Juegos",
+                "WiFi"
+            ],
+            "fotos": [
+                "1.jpg",
+                "2.jpg",
+                "3.jpg",
+                "4.jpg",
+                "5.jpg"
+            ],
+            "carpeta_fotos": "solicitud_20251112_180724"
+        },
+        "fecha_rechazo": "2025-11-12T18:08:11.309708",
+        "motivo_rechazo": "Fotografias"
+    },
+    {
+        "id": "solicitud_20251209_122945",
+        "fecha_solicitud": "2025-12-09T12:29:45.258786",
+        "estado": "aprobado",
+        "datos": {
+            "nombre": "Mario",
+            "categoria": "Salón Infantil",
+            "descripcion": "Buen lugar",
+            "direccion": "Av. Juan pablo",
+            "zona": "Villa Adela",
+            "telefono": "67107296",
+            "whatsapp": "67107296",
+            "email": "luis10montoya11@email.com",
+            "google_maps": "",
+            "horarios": {},
+            "servicios": [],
+            "fotos": [
+                "1.jpg",
+                "2.jpg",
+                "3.jpg",
+                "4.jpg"
+            ],
+            "carpeta_fotos": "solicitud_20251209_122945"
+        },
+        "fecha_aprobacion": "2025-12-09T12:30:55.004410",
+        "salon_id": 6
+    },
+    {
+        "id": "solicitud_20251209_123312",
+        "fecha_solicitud": "2025-12-09T12:33:12.156697",
+        "estado": "rechazado",
+        "datos": {
+            "nombre": "Mario",
+            "categoria": "Salón Infantil",
+            "descripcion": "rg",
+            "direccion": "Av. Juan pablo",
+            "zona": "16 de Julio",
+            "telefono": "67107296",
+            "whatsapp": "67107296",
+            "email": "luis10montoya11@email.com",
+            "google_maps": "",
+            "horarios": {},
+            "servicios": [],
+            "fotos": [
+                "1.jpg",
+                "2.jpg",
+                "3.jpg",
+                "4.jpg"
+            ],
+            "carpeta_fotos": "solicitud_20251209_123312"
+        },
+        "fecha_rechazo": "2025-12-09T12:33:42.071238",
+        "motivo_rechazo": "fotos"
+    },
+    {
+        "id": "solicitud_20251210_135259",
+        "fecha_solicitud": "2025-12-10T13:52:59.643503",
+        "estado": "aprobado",
+        "datos": {
+            "nombre": "J&J salon de eventos infantiles",
+            "categoria": "Salón Infantil",
+            "descripcion": "ES un salon infantil que cuenta con tematicas musicales, pintura de rostros y mas",
+            "direccion": "C. Catacora, El Alto",
+            "zona": "16 de Julio",
+            "telefono": "68267270",
+            "whatsapp": "68267270",
+            "email": "J&J@gmail.com",
+            "google_maps": "https://maps.app.goo.gl/6uT8HWp8bZC1Zejv8",
+            "horarios": [
+                {
+                    "dia": "Lunes",
+                    "apertura": null,
+                    "cierre": null,
+                    "cerrado": true
+                },
+                {
+                    "dia": "Martes",
+                    "apertura": "09:00",
+                    "cierre": "21:00",
+                    "cerrado": false
+                },
+                {
+                    "dia": "Miercoles",
+                    "apertura": "09:00",
+                    "cierre": "21:00",
+                    "cerrado": false
+                },
+                {
+                    "dia": "Jueves",
+                    "apertura": "09:00",
+                    "cierre": "21:00",
+                    "cerrado": false
+                },
+                {
+                    "dia": "Viernes",
+                    "apertura": "09:00",
+                    "cierre": "21:00",
+                    "cerrado": false
+                },
+                {
+                    "dia": "Sabado",
+                    "apertura": "09:00",
+                    "cierre": "18:00",
+                    "cerrado": false
+                },
+                {
+                    "dia": "Domingo",
+                    "apertura": "10:00",
+                    "cierre": "18:00",
+                    "cerrado": false
+                }
+            ],
+            "servicios": [],
+            "fotos": [
+                "1.jpg",
+                "2.jpg",
+                "3.jpg"
+            ],
+            "carpeta_fotos": "solicitud_20251210_135259"
+        },
+        "fecha_aprobacion": "2025-12-10T14:36:51.365317",
+        "salon_id": 11
+    },
+    {
+        "id": "solicitud_20251210_144728",
+        "fecha_solicitud": "2025-12-10T14:47:28.130439",
+        "estado": "aprobado",
+        "datos": {
+            "nombre": "Salon Infantil JOELITO",
+            "categoria": "Salón Infantil",
+            "descripcion": "Lugar infantil que cuenta con una variedad de elementos recreativos",
+            "direccion": "Rafael Pabon esquina, catacora",
+            "zona": "Ballivián",
+            "telefono": "60699420",
+            "whatsapp": "60699420",
+            "email": "SalonJoelito@gmail.com",
+            "google_maps": "https://maps.app.goo.gl/vFmkQokCZJ33DrpA6",
+            "horarios": [
+                {
+                    "dia": "Lunes",
+                    "apertura": "08:00",
+                    "cierre": "20:00",
+                    "cerrado": false
+                },
+                {
+                    "dia": "Martes",
+                    "apertura": "08:00",
+                    "cierre": "20:00",
+                    "cerrado": false
+                },
+                {
+                    "dia": "Miercoles",
+                    "apertura": "08:00",
+                    "cierre": "20:00",
+                    "cerrado": false
+                },
+                {
+                    "dia": "Jueves",
+                    "apertura": "08:00",
+                    "cierre": "20:00",
+                    "cerrado": false
+                },
+                {
+                    "dia": "Viernes",
+                    "apertura": "08:00",
+                    "cierre": "20:00",
+                    "cerrado": false
+                },
+                {
+                    "dia": "Sabado",
+                    "apertura": "08:00",
+                    "cierre": "20:00",
+                    "cerrado": false
+                },
+                {
+                    "dia": "Domingo",
+                    "apertura": "08:00",
+                    "cierre": "20:00",
+                    "cerrado": false
+                }
+            ],
+            "servicios": [],
+            "fotos": [
+                "1.jpg",
+                "2.jpg",
+                "3.jpg",
+                "4.jpg",
+                "5.jpg"
+            ],
+            "carpeta_fotos": "solicitud_20251210_144728"
+        },
+        "fecha_aprobacion": "2025-12-10T14:47:40.646107",
+        "salon_id": 12
+    },
+    {
+        "id": "solicitud_20251210_145608",
+        "fecha_solicitud": "2025-12-10T14:56:09.014814",
+        "estado": "aprobado",
+        "datos": {
+            "nombre": "Salon de eventos infantiles \"El ***********",
+            "categoria": "Salón Infantil",
+            "descripcion": "Brindamos servicios de fiestas infantiles, con un espacio grande...",
+            "direccion": "Av. 16 de Julio 60, El Alto",
+            "zona": "16 de Julio",
+            "telefono": "No disponible",
+            "whatsapp": "",
+            "email": "",
+            "google_maps": "https://maps.app.goo.gl/nwqZWyxktHt6tnzK8",
+            "horarios": [
+                {
+                    "dia": "Lunes",
+                    "apertura": "09:00",
+                    "cierre": "21:00",
+                    "cerrado": false
+                },
+                {
+                    "dia": "Martes",
+                    "apertura": "09:00",
+                    "cierre": "21:00",
+                    "cerrado": false
+                },
+                {
+                    "dia": "Miercoles",
+                    "apertura": "09:00",
+                    "cierre": "21:00",
+                    "cerrado": false
+                },
+                {
+                    "dia": "Jueves",
+                    "apertura": "09:00",
+                    "cierre": "21:00",
+                    "cerrado": false
+                },
+                {
+                    "dia": "Viernes",
+                    "apertura": "09:00",
+                    "cierre": "21:00",
+                    "cerrado": false
+                },
+                {
+                    "dia": "Sabado",
+                    "apertura": "09:00",
+                    "cierre": "18:00",
+                    "cerrado": false
+                },
+                {
+                    "dia": "Domingo",
+                    "apertura": "10:00",
+                    "cierre": "18:00",
+                    "cerrado": false
+                }
+            ],
+            "servicios": [],
+            "fotos": [
+                "1.jpg",
+                "2.jpg",
+                "3.jpg"
+            ],
+            "carpeta_fotos": "solicitud_20251210_145608"
+        },
+        "fecha_aprobacion": "2025-12-10T14:56:37.652721",
+        "salon_id": 13
+    },
+    {
+        "id": "solicitud_20251210_150531",
+        "fecha_solicitud": "2025-12-10T15:05:31.746051",
+        "estado": "aprobado",
+        "datos": {
+            "nombre": "Salón de Fiestas Infantiles Cocazos",
+            "categoria": "Salón Infantil",
+            "descripcion": "El salon infantil cuenta con un espacio para concentrar una cantidad significativa de niños, se brinda el servicio de decoración...",
+            "direccion": "Fernán Caballero 868 3, El Alto",
+            "zona": "Ceja",
+            "telefono": "No disponible",
+            "whatsapp": "",
+            "email": "Saloncocazos@gmail.com",
+            "google_maps": "https://maps.app.goo.gl/huHnQbKW5jMMNheF8",
+            "horarios": [
+                {
+                    "dia": "Lunes",
+                    "apertura": "09:00",
+                    "cierre": "19:00",
+                    "cerrado": false
+                },
+                {
+                    "dia": "Martes",
+                    "apertura": "09:00",
+                    "cierre": "19:00",
+                    "cerrado": false
+                },
+                {
+                    "dia": "Miercoles",
+                    "apertura": "09:00",
+                    "cierre": "19:00",
+                    "cerrado": false
+                },
+                {
+                    "dia": "Jueves",
+                    "apertura": "09:00",
+                    "cierre": "19:00",
+                    "cerrado": false
+                },
+                {
+                    "dia": "Viernes",
+                    "apertura": "09:00",
+                    "cierre": "19:00",
+                    "cerrado": false
+                },
+                {
+                    "dia": "Sabado",
+                    "apertura": "09:00",
+                    "cierre": "19:00",
+                    "cerrado": false
+                },
+                {
+                    "dia": "Domingo",
+                    "apertura": "09:00",
+                    "cierre": "19:00",
+                    "cerrado": false
+                }
+            ],
+            "servicios": [],
+            "fotos": [
+                "1.jpg",
+                "2.jpg",
+                "3.jpg"
+            ],
+            "carpeta_fotos": "solicitud_20251210_150531"
+        },
+        "fecha_aprobacion": "2025-12-10T15:05:39.699134",
+        "salon_id": 14
+    },
+    {
+        "id": "solicitud_20251210_151514",
+        "fecha_solicitud": "2025-12-10T15:15:15.017990",
+        "estado": "aprobado",
+        "datos": {
+            "nombre": "Salon de fiestas infantiles Chalo",
+            "categoria": "Salón Infantil",
+            "descripcion": "El salon infantil cuenta con un espacio de recreación con juegos entretenidos, ademas cuenta con el alquiler de mesas y sillas, entre etros",
+            "direccion": "Av. del Policia 350, El Alto",
+            "zona": "Ciudad Satélite",
+            "telefono": "74010459",
+            "whatsapp": "74010459",
+            "email": "Salonchalo@gmail.com",
+            "google_maps": "https://maps.app.goo.gl/sp2W7MBK1W7rNcMSA",
+            "horarios": [
+                {
+                    "dia": "Lunes",
+                    "apertura": "12:00",
+                    "cierre": "21:00",
+                    "cerrado": false
+                },
+                {
+                    "dia": "Martes",
+                    "apertura": "12:00",
+                    "cierre": "21:00",
+                    "cerrado": false
+                },
+                {
+                    "dia": "Miercoles",
+                    "apertura": "12:00",
+                    "cierre": "21:00",
+                    "cerrado": false
+                },
+                {
+                    "dia": "Jueves",
+                    "apertura": "12:00",
+                    "cierre": "21:00",
+                    "cerrado": false
+                },
+                {
+                    "dia": "Viernes",
+                    "apertura": "12:00",
+                    "cierre": "21:00",
+                    "cerrado": false
+                },
+                {
+                    "dia": "Sabado",
+                    "apertura": "12:00",
+                    "cierre": "21:00",
+                    "cerrado": false
+                },
+                {
+                    "dia": "Domingo",
+                    "apertura": "12:00",
+                    "cierre": "21:00",
+                    "cerrado": false
+                }
+            ],
+            "servicios": [],
+            "fotos": [
+                "1.jpg",
+                "2.jpg",
+                "3.jpg",
+                "4.jpg",
+                "5.jpg"
+            ],
+            "carpeta_fotos": "solicitud_20251210_151514"
+        },
+        "fecha_aprobacion": "2025-12-10T15:15:23.541530",
+        "salon_id": 15
     }
 ]

@@ -1,0 +1,23 @@
+[2025-11-19 12:42:26] ❌ Login fallido - IP: 127.0.0.1 - Email: admin@test.com' OR '1'='1 - Razón: Admin - Email inválido
+[2025-11-19 12:42:26] ❌ Login fallido - IP: 127.0.0.1 - Email: admin@test.com' OR '1'='1'-- - Razón: Admin - Email inválido
+[2025-11-19 12:42:26] ❌ Login fallido - IP: 127.0.0.1 - Email: admin@test.com' OR '1'='1'/* - Razón: Admin - Email inválido
+[2025-11-19 12:42:26] ❌ Login fallido - IP: 127.0.0.1 - Email: admin@test.comadmin' OR '1'='1 - Razón: Admin bloqueado por 30 minutos
+[2025-11-19 13:00:55] ❌ Login fallido - IP: 127.0.0.1 - Email: admin@kinderfiesta.com - Razón: Admin - Credenciales incorrectas
+[2025-11-19 13:01:07] ❌ Login fallido - IP: 127.0.0.1 - Email: admin@kinderfiesta.com - Razón: Admin - Credenciales incorrectas
+[2025-11-19 13:01:19] ✅ Login exitoso - IP: 127.0.0.1 - Email: admin@kinderfiesta.com - Tipo: ADMIN
+[2025-11-19 14:34:27] ✅ Login exitoso - IP: 127.0.0.1 - Email: admin@kinderfiesta.com - Tipo: ADMIN
+[2025-11-19 17:14:40] ✅ Login exitoso - IP: 127.0.0.1 - Email: admin@kinderfiesta.com - Tipo: ADMIN
+[2025-11-19 18:14:48] ✅ Login exitoso - IP: 127.0.0.1 - Email: admin@kinderfiesta.com - Tipo: ADMIN
+[2025-12-04 14:16:46] ✅ Login exitoso - IP: 127.0.0.1 - Email: admin@kinderfiesta.com - Tipo: ADMIN
+[2025-12-09 12:30:18] ✅ Login exitoso - IP: 127.0.0.1 - Email: admin@kinderfiesta.com - Tipo: ADMIN
+[2025-12-09 16:06:02] ❌ Login fallido - IP: 127.0.0.1 - Email: montoyaronal682@gmail.com - Razón: Admin - Credenciales incorrectas
+[2025-12-09 16:06:02] ❌ Login fallido - IP: 127.0.0.1 - Email: montoyaronal682@gmail.com - Razón: Admin - Credenciales incorrectas
+[2025-12-09 16:06:12] ✅ Login exitoso - IP: 127.0.0.1 - Email: admin@kinderfiesta.com - Tipo: ADMIN
+[2025-12-09 21:25:05] ❌ Login fallido - IP: 127.0.0.1 - Email: montoyaronal682@gmail.com - Razón: Credenciales incorrectas
+[2025-12-09 22:40:13] ✅ Login exitoso - IP: 127.0.0.1 - Email: admin@kinderfiesta.com - Tipo: ADMIN
+[2025-12-09 22:52:23] ✅ Login exitoso - IP: 127.0.0.1 - Email: admin@kinderfiesta.com - Tipo: ADMIN
+[2025-12-10 12:42:44] ❌ Login fallido - IP: 127.0.0.1 - Email: Nilea10@gmail.com - Razón: Credenciales incorrectas
+[2025-12-10 13:18:26] ✅ Login exitoso - IP: 127.0.0.1 - Email: admin@kinderfiesta.com - Tipo: ADMIN
+[2025-12-10 14:36:44] ✅ Login exitoso - IP: 127.0.0.1 - Email: admin@kinderfiesta.com - Tipo: ADMIN
+[2025-12-10 16:52:20] ❌ Login fallido - IP: 127.0.0.1 - Email: admin@kinderfiesta.com - Razón: Admin - Credenciales incorrectas
+[2025-12-10 16:52:29] ✅ Login exitoso - IP: 127.0.0.1 - Email: admin@kinderfiesta.com - Tipo: ADMIN

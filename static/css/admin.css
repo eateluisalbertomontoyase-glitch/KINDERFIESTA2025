@@ -1,0 +1,330 @@
+/* ============================================
+   KINDERFIESTA - ADMIN PANEL STYLES
+   Estilos para panel de administración
+   ============================================ */
+
+:root {
+    --primary: #FF6B6B;
+    --primary-dark: #EE5A52;
+    --secondary: #004EA8;
+    --accent: #FFD93D;
+    --success: #6BCB77;
+    --danger: #E74C3C;
+    --light-bg: #F5F7FA;
+    --white: #FFFFFF;
+    --text-dark: #2D3436;
+    --text-gray: #636E72;
+    --border: #E8E8E8;
+    --shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    --shadow-lg: 0 8px 24px rgba(0, 0, 0, 0.12);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    background: var(--light-bg);
+    color: var(--text-dark);
+}
+
+/* ============ ADMIN PANEL LAYOUT ============ */
+.admin-panel-container {
+    display: flex;
+    max-width: 1400px;
+    margin: 30px auto;
+    gap: 30px;
+    padding: 0 20px;
+}
+
+.admin-sidebar {
+    flex: 0 0 280px;
+    background: white;
+    border-radius: 15px;
+    padding: 25px;
+    box-shadow: var(--shadow);
+    max-height: 80vh;
+    overflow-y: auto;
+}
+
+.admin-content {
+    flex: 1;
+    background: white;
+    border-radius: 15px;
+    padding: 30px;
+    box-shadow: var(--shadow);
+    max-height: 80vh;
+    overflow-y: auto;
+}
+
+/* ============ SALONES LIST ============ */
+.salon-list-header {
+    color: var(--primary);
+    font-size: 1.3em;
+    margin-bottom: 16px;
+    font-weight: 900;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.salon-search {
+    width: 100%;
+    padding: 12px 16px;
+    border: 2px solid var(--border);
+    border-radius: 10px;
+    margin-bottom: 20px;
+    font-size: 0.95em;
+    font-family: inherit;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.salon-search:focus {
+    outline: none;
+    border-color: var(--primary);
+    box-shadow: 0 0 0 3px rgba(255, 107, 107, 0.1);
+}
+
+.salon-item {
+    background: linear-gradient(135deg, #FFF5E6 0%, #FFEBCC 100%);
+    padding: 16px;
+    border-radius: 10px;
+    margin-bottom: 12px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    border: 2px solid transparent;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.salon-item:hover {
+    background: linear-gradient(135deg, #FFEBCC 0%, #FFE0B3 100%);
+    transform: translateX(5px);
+    border-color: var(--primary);
+}
+
+.salon-item-info {
+    flex: 1;
+}
+
+.salon-item strong {
+    color: var(--text-dark);
+    display: block;
+    font-weight: 900;
+    margin-bottom: 4px;
+}
+
+.salon-item small {
+    color: var(--text-gray);
+    display: block;
+    font-weight: 600;
+    font-size: 0.85em;
+}
+
+.salon-item-actions {
+    display: flex;
+    gap: 8px;
+    margin-left: 10px;
+}
+
+.btn-icon {
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 18px;
+    padding: 8px;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+}
+
+.btn-icon:hover {
+    transform: scale(1.2);
+}
+
+.btn-ocultar {
+    color: #004EA8;
+}
+
+.btn-ocultar:hover {
+    background: rgba(0, 78, 168, 0.1);
+}
+
+.btn-eliminar-salon {
+    color: #E74C3C;
+}
+
+.btn-eliminar-salon:hover {
+    background: rgba(231, 76, 60, 0.1);
+}
+
+.salon-item.oculto {
+    opacity: 0.5;
+    background: #F0F0F0;
+}
+
+/* ============ COMENTARIOS ============ */
+.comentarios-list {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.comentario-admin {
+    background: linear-gradient(135deg, #FFF5E6 0%, #FFEBCC 100%);
+    border-left: 5px solid var(--primary);
+    border-radius: 10px;
+    padding: 20px;
+    transition: all 0.3s ease;
+}
+
+.comentario-admin:hover {
+    transform: translateY(-3px);
+    box-shadow: var(--shadow-lg);
+}
+
+.comentario-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 12px;
+}
+
+.comentario-autor {
+    font-weight: 900;
+    color: var(--primary);
+    font-size: 1.05em;
+}
+
+.comentario-rating {
+    color: var(--accent);
+    font-size: 1em;
+}
+
+.comentario-texto {
+    color: var(--text-gray);
+    line-height: 1.6;
+    margin-bottom: 12px;
+}
+
+.comentario-fecha {
+    color: #A9A9A9;
+    font-size: 0.85em;
+    font-weight: 600;
+}
+
+.admin-actions {
+    display: flex;
+    gap: 10px;
+    margin-top: 12px;
+}
+
+.btn-editar,
+.btn-eliminar {
+    padding: 10px 16px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 0.9em;
+    font-weight: 700;
+    transition: all 0.3s ease;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.btn-editar {
+    background: var(--success);
+    color: white;
+}
+
+.btn-editar:hover {
+    background: #5BBF6F;
+    transform: translateY(-2px);
+}
+
+.btn-eliminar {
+    background: var(--danger);
+    color: white;
+}
+
+.btn-eliminar:hover {
+    background: #C0392B;
+    transform: translateY(-2px);
+}
+
+/* ============ NO COMENTARIOS ============ */
+.no-comentarios {
+    text-align: center;
+    color: var(--text-gray);
+    font-style: italic;
+    padding: 30px;
+    background: var(--light-bg);
+    border-radius: 10px;
+    font-weight: 600;
+}
+
+/* ============ RESPONSIVE ============ */
+@media (max-width: 1024px) {
+    .admin-panel-container {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .admin-sidebar {
+        flex: 0 0 auto;
+        max-height: none;
+    }
+
+    .admin-content {
+        flex: 1;
+        max-height: none;
+    }
+}
+
+@media (max-width: 768px) {
+    .admin-panel-container {
+        margin: 20px 0;
+    }
+
+    .salon-item {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .salon-item-actions {
+        margin-left: 0;
+        margin-top: 10px;
+        width: 100%;
+    }
+
+    .btn-editar,
+    .btn-eliminar {
+        flex: 1;
+    }
+}
+
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: var(--light-bg);
+}
+
+::-webkit-scrollbar-thumb {
+    background: var(--primary);
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: var(--primary-dark);
+}
